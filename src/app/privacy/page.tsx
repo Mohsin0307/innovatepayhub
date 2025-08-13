@@ -7,7 +7,7 @@ const PrivacyPolicyPage: React.FC = () => {
         <h1 className="text-3xl font-bold mb-6">Privacy Policy</h1>
 
         <p className="mb-6 text-[16px] leading-relaxed">
-          This Privacy Policy describes how InnovatePay Hub collects, uses, and protects your information when you use our website and services.
+          This Privacy Policy describes how Central Payments Office collects, uses, and protects your information when you use our website and services.
         </p>
 
         <h2 className="text-xl font-semibold mt-8 mb-3">1. Information We Collect</h2>
@@ -55,13 +55,7 @@ const PrivacyPolicyPage: React.FC = () => {
           We may update this Privacy Policy from time to time. Any changes will be posted on this page with a revised effective date.
         </p>
 
-        <h2 className="text-xl font-semibold mt-8 mb-3">8. Contact Us</h2>
-        <p className="mb-6">
-          If you have any questions about this policy or how we handle your data, please contact us at:
-        </p>
-        <p className="mb-1">📧 Email: <a href="mailto:info@innovatepayhub.com" className="text-teal-600 underline">info@innovatepayhub.com</a></p>
-        <p>🌐 Website: <a href="https://www.innovatepayhub.com" className="text-teal-600 underline">www.innovatepayhub.com</a></p>
-
+       
         <p className="mt-10 text-sm text-gray-500">Last updated: June 6, 2025</p>
       </div>
     </section>

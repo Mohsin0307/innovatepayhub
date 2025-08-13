@@ -11,9 +11,9 @@ export default function Navbar() {
 
   return (
     <>
-      <nav className="bg-[#2c4a5c] pl-10 shadow-md p-4 flex justify-between items-center relative z-40">
-        <Link href="/" className="text-xl font-bold text-white">
-          InnovatePay Hub
+      <nav className="bg-[#2c4a5c] pl-15  shadow-md p-4  flex justify-between items-center relative z-40">
+        <Link href="/" className="text-xl font-bold text-white ml-10">
+        Central Payments Office
         </Link>
         <button 
           onClick={toggleMenu} 
@@ -94,24 +94,7 @@ export default function Navbar() {
                         Sport
                       </Link>
                     </li>
-                    <li>
-                      <Link 
-                        href="/" 
-                        className="block py-2 px-4 text-sm text-gray-300 hover:text-white hover:bg-gray-700 rounded-md transition-colors"
-                        onClick={toggleMenu}
-                      >
-                        Entertainment
-                      </Link>
-                    </li>
-                    <li>
-                      <Link 
-                        href="/" 
-                        className="block py-2 px-4 text-sm text-gray-300 hover:text-white hover:bg-gray-700 rounded-md transition-colors"
-                        onClick={toggleMenu}
-                      >
-                        Education
-                      </Link>
-                    </li>
+                   
                   </ul>
                 )}
               </div>
@@ -163,7 +146,7 @@ export default function Navbar() {
             </li>
             <li>
               <Link 
-                href="/" 
+                href="/privacy" 
                 className="block py-3 px-4 hover:bg-gray-700 rounded-md transition-colors"
                 onClick={toggleMenu}
               >

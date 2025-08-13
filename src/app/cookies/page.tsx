@@ -7,7 +7,7 @@ const CookiePolicyPage: React.FC = () => {
         <h1 className="text-3xl font-bold mb-6">Cookie Policy</h1>
 
         <p className="mb-6 text-[16px] leading-relaxed">
-          This Cookie Policy explains how InnovatePay Hub uses cookies and similar technologies on our website. By continuing to browse or use our site, you consent to the use of cookies as described in this policy.
+          This Cookie Policy explains how Central Payments Office uses cookies and similar technologies on our website. By continuing to browse or use our site, you consent to the use of cookies as described in this policy.
         </p>
 
         <h2 className="text-xl font-semibold mt-8 mb-3">1. What Are Cookies?</h2>
@@ -43,12 +43,7 @@ const CookiePolicyPage: React.FC = () => {
           We may update this Cookie Policy to reflect changes in technology, legal requirements, or our practices. Updates will be posted on this page with a revised effective date.
         </p>
 
-        <h2 className="text-xl font-semibold mt-8 mb-3">7. Contact Us</h2>
-        <p className="mb-6">
-          If you have any questions about our Cookie Policy, please contact us:
-        </p>
-        <p className="mb-1">📧 Email: <a href="mailto:info@innovatepayhub.com" className="text-teal-600 underline">info@innovatepayhub.com</a></p>
-        <p>🌐 Website: <a href="https://www.innovatepayhub.com" className="text-teal-600 underline">www.innovatepayhub.com</a></p>
+       
 
         <p className="mt-10 text-sm text-gray-500">Last updated: June 6, 2025</p>
       </div>

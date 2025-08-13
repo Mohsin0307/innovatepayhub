@@ -19,7 +19,7 @@ const GlobalSponsorshipSection: React.FC = () => {
           </h2>
           {/* Paragraph 1 */}
           <p className="text-[17px] md:text-[19px] leading-relaxed text-white/90 mb-10 max-w-4xl hover:text-white transition-colors duration-300">
-            InnovatePayHub boasts over three decades of expertise in uncovering methods that enable exhibition 
+            Central Payments Office boasts over three decades of expertise in uncovering methods that enable exhibition 
             organisers to significantly boost their sponsorship income. As a premier global sponsorship consultancy, 
             we serve a diverse clientele within the exhibition industry, including notable names such as Informa, The 
             International Chamber of Commerce, and The Farnborough International Airshow.
@@ -40,7 +40,7 @@ const GlobalSponsorshipSection: React.FC = () => {
             </h3>
             {/* Paragraph 2 */}
             <p className="text-[17px] md:text-[19px] leading-relaxed text-white/90 mb-8 hover:text-white transition-colors duration-300">
-              InnovatePayHub is increasingly working with companies through sponsorship as well as 
+              Central Payments Office is increasingly working with companies through sponsorship as well as 
               strategic partnerships to help deliver SDG17.
             </p>
             {/* SDG Goal Explanation */}

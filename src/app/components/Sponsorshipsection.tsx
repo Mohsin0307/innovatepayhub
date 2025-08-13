@@ -16,15 +16,15 @@ const SponsorshipSection: React.FC = () => {
           <h2 className="text-[28px] md:text-[36px] lg:text-[42px] font-bold text-[#1A1A1A] mb-6 leading-tight hover:text-blue-600 transition-colors duration-300">
             Sponsorship & Strategic Partnerships
           </h2>
-          <div className="w-24 h-1 bg-gradient-to-r from-blue-500 to-teal-500 mx-auto rounded-full"></div>
+          {/* <div className="w-24 h-1 bg-gradient-to-r from-blue-500 to-teal-500 mx-auto rounded-full"></div> */}
         </div>
 
         {/* Content Container */}
         <div className="bg-white rounded-3xl shadow-xl p-8 md:p-12 hover:shadow-2xl transition-shadow duration-500 transform hover:scale-[1.01] transition-transform">
           {/* Paragraph 1 */}
           <p className="text-[17px] md:text-[18px] leading-relaxed text-[#333] mb-6 hover:text-[#1A1A1A] transition-colors duration-300">
-            // eslint-disable-next-line react/no-unescaped-entities
-            InnovatePayHub's extensive range of{" "}
+            {/* eslint-disable-next-line react/no-unescaped-entities */}
+            Central Payments Office's extensive range of{" "}
             <a
               href="#"
               className="text-teal-600 hover:text-teal-700 hover:underline font-medium transition-all duration-300 relative group"
@@ -57,7 +57,6 @@ const SponsorshipSection: React.FC = () => {
           </p>
 
           {/* Features Grid */}
-          // eslint-disable-next-line react/no-unescaped-entities
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
             <div className="bg-gradient-to-br from-blue-50 to-blue-100 p-6 rounded-2xl hover:from-blue-100 hover:to-blue-200 transition-all duration-300 transform hover:scale-105">
               <div className="w-12 h-12 bg-blue-500 rounded-xl flex items-center justify-center mb-4">
@@ -91,36 +90,16 @@ const SponsorshipSection: React.FC = () => {
           </div>
 
           {/* Secondary Heading */}
-          // eslint-disable-next-line react/no-unescaped-entities
           <h3 className="text-[24px] md:text-[28px] font-bold text-[#1A1A1A] mb-6 text-center hover:text-blue-600 transition-colors duration-300">
-            Experts in Local, Regional, and Global Sponsorship Strategy, Audit & Activation
           </h3>
 
           {/* Final Paragraph with Stats */}
           <div className="bg-gradient-to-r from-blue-50 to-teal-50 p-8 rounded-2xl">
             <p className="text-[17px] md:text-[18px] leading-relaxed text-[#333] mb-6 hover:text-[#1A1A1A] transition-colors duration-300">
-              As part of InnovatePayHub's growing global footprint, we are proud to partner with industry specialists and performance marketers to offer sponsorship services across North America, Europe, Asia, and other high-growth fintech markets.
+              As part of Central Payments Office's growing global footprint, we are proud to partner with industry specialists and performance marketers to offer sponsorship services across North America, Europe, Asia, and other high-growth fintech markets.
             </p>
 
-            {/* Global Reach Stats */}
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-6 mt-8">
-              <div className="text-center">
-                <div className="text-2xl md:text-3xl font-bold text-blue-600 mb-1">50+</div>
-                <div className="text-sm text-gray-600">Global Partners</div>
-              </div>
-              <div className="text-center">
-                <div className="text-2xl md:text-3xl font-bold text-teal-600 mb-1">25+</div>
-                <div className="text-sm text-gray-600">Countries Served</div>
-              </div>
-              <div className="text-center">
-                <div className="text-2xl md:text-3xl font-bold text-emerald-600 mb-1">95%</div>
-                <div className="text-sm text-gray-600">Client Retention</div>
-              </div>
-              <div className="text-center">
-                <div className="text-2xl md:text-3xl font-bold text-purple-600 mb-1">$100M+</div>
-                <div className="text-sm text-gray-600">Revenue Generated</div>
-              </div>
-            </div>
+           
           </div>
 
           {/* Call to Action */}

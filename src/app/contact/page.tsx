@@ -171,7 +171,7 @@ const ContactUsPage: React.FC = () => {
           </h1>
           <p className="text-lg text-gray-600 max-w-2xl mx-auto">
             Ready to boost your exhibition sponsorship revenue? Get in touch with our expert team 
-            at InnovatePayHub and discover how we can help you achieve your goals.
+            at Central Payments Office and discover how we can help you achieve your goals.
           </p>
         </div>
 
@@ -193,24 +193,21 @@ const ContactUsPage: React.FC = () => {
                   <div>
                     <h4 className="font-medium text-gray-800">Address</h4>
                     <p className="text-gray-600 text-sm">
-                      123 Business District<br />
-                      Karachi, Sindh 75000<br />
-                      Pakistan
+                    Central Payments Office Ltd
+                    <br />
+                    2nd floor, college road
+                    <br />
+                    17 King Edwards Road 
+                    <br />
+                    Ruislip 
+                    <br />
+                    London 
+                    <br />
+                    HA4 7AE
                     </p>
                   </div>
                 </div>
 
-                <div className="flex items-start space-x-3">
-                  <div className="w-8 h-8 bg-emerald-100 rounded-lg flex items-center justify-center flex-shrink-0">
-                    <svg className="w-4 h-4 text-emerald-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
-                    </svg>
-                  </div>
-                  <div>
-                    <h4 className="font-medium text-gray-800">Phone</h4>
-                    <p className="text-gray-600 text-sm">+92 21 1234 5678</p>
-                  </div>
-                </div>
 
                 <div className="flex items-start space-x-3">
                   <div className="w-8 h-8 bg-purple-100 rounded-lg flex items-center justify-center flex-shrink-0">

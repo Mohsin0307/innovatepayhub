@@ -59,10 +59,10 @@ export default function SponsorSplit() {
                 Are you a sponsor or a potential sponsor looking for expert advice and support?
               </p>
               <div className="pt-3">
-                <Link href="/services/sponsors">
+                <Link href="/advertising-by-association">
                   <button className="group bg-[#e4413d] hover:bg-[#c7322f] transition-all duration-300 text-white px-6 py-3 font-bold text-sm tracking-wider uppercase rounded-lg shadow-lg hover:shadow-xl transform hover:-translate-y-1 active:translate-y-0">
                     <span className="flex items-center justify-center space-x-2">
-                      <span>Services for Sponsors</span>
+                      <span>Advertising By Association</span>
                       <svg className="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
                       </svg>
@@ -83,14 +83,13 @@ export default function SponsorSplit() {
               </div>
               <h2 className="text-3xl font-bold mb-3 tracking-tight">Sponsor Seekers</h2>
               <p className="text-lg leading-relaxed text-white/95">
-                // eslint-disable-next-line react/no-unescaped-entities
-                We've helped many organisations from all sectors achieve impressive results.
+                We&apos;ve helped many organisations from all sectors achieve impressive results.
               </p>
               <div className="pt-3">
-                <Link href="/services/sponsorship">
+                <Link href="/sponsorship">
                   <button className="group bg-[#e4413d] hover:bg-[#c7322f] transition-all duration-300 text-white px-6 py-3 font-bold text-sm tracking-wider uppercase rounded-lg shadow-lg hover:shadow-xl transform hover:-translate-y-1 active:translate-y-0">
                     <span className="flex items-center justify-center space-x-2">
-                      <span>Sponsorship Services</span>
+                      <span>Sponsorship Advertising</span>
                       <svg className="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
                       </svg>

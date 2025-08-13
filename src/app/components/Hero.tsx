@@ -33,14 +33,14 @@ export default function HeroSection() {
       {/* Content */}
       <div className="relative z-20 text-center px-6 max-w-5xl mx-auto">
         <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6 leading-tight">
-          Smart Sponsorship Solutions{' '}
+        Smart Sponsorship Solutions{' '}
           <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-blue-400">
             That Deliver Results
           </span>
         </h1>
         
         <p className="text-lg md:text-xl lg:text-2xl text-gray-200 mb-10 max-w-4xl mx-auto leading-relaxed">
-          From strategy to activation, InnovatePay Hub connects brands and rights holders 
+          From strategy to activation, Central Payments Office connects brands and rights holders 
           with sponsorships that drive measurable impact.
         </p>
 

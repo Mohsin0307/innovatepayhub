@@ -54,9 +54,9 @@ const ServicesPage: React.FC = () => {
         transition={{ duration: 0.6 }}
         className="bg-gradient-to-r from-teal-600 to-blue-700 text-white py-20 px-6 md:px-12 lg:px-32 text-center"
       >
-        <h1 className="text-4xl font-bold mb-4">Sponsorship Services</h1>
+        <h1 className="text-4xl font-bold mb-4">Advertising By Association</h1>
         <p className="text-lg max-w-3xl mx-auto">
-          At InnovatePay Hub, we work with both sponsors and sponsor seekers. Our strategic and tailored services help maximize sponsorship value, revenue, and long-term partnerships.
+        At Central Payments Office, we work with both sponsors and sponsor seekers. Our strategic and tailored services help maximize sponsorship value, revenue, and long-term partnerships.
         </p>
       </motion.section>
 
@@ -69,7 +69,7 @@ const ServicesPage: React.FC = () => {
           transition={{ duration: 0.5 }}
           className="text-2xl font-bold mb-8 text-center"
         >
-          Our Core Sponsorship Services
+          Our Core Advertising By Association Services
         </motion.h2>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 text-gray-700 text-[15px]">
